@@ -1,0 +1,20 @@
+Consultas en inbox: 14   Estado: data/state.json
+
+  [omitida]      consulta_001: ya estaba resolved
+  [omitida]      consulta_002: ya estaba resolved
+  [omitida]      consulta_003: ya estaba resolved
+  [omitida]      consulta_004: ya estaba resolved
+  [omitida]      consulta_005: ya estaba resolved
+  [omitida]      consulta_006: ya estaba resolved
+  [omitida]      consulta_007: ya estaba resolved
+  [omitida]      consulta_008: ya estaba resolved
+  [omitida]      consulta_009: ya estaba needs_review
+  [omitida]      consulta_010: ya estaba needs_review
+  [omitida]      consulta_011: ya estaba needs_review
+  [omitida]      consulta_012: ya estaba needs_review
+  [omitida]      consulta_013: ya estaba resolved
+  [error       ] consulta_014: Fallo técnico al llamar a n8n: El Webhook devolvió HTTP 500
+
+Resumen: {'resolved': 0, 'needs_review': 0, 'error': 1, 'omitidas': 13}
+Solicitudes enviadas a n8n en esta ejecución: 1
+Tablero: data/tablero.html

@@ -1,0 +1,18 @@
+Consultas en inbox: 12   Estado: data/state.json
+
+  [omitida]      consulta_001: ya estaba resolved
+  [omitida]      consulta_002: ya estaba resolved
+  [omitida]      consulta_003: ya estaba resolved
+  [omitida]      consulta_004: ya estaba resolved
+  [omitida]      consulta_005: ya estaba resolved
+  [omitida]      consulta_006: ya estaba resolved
+  [omitida]      consulta_007: ya estaba resolved
+  [omitida]      consulta_008: ya estaba resolved
+  [omitida]      consulta_009: ya estaba needs_review
+  [omitida]      consulta_010: ya estaba needs_review
+  [omitida]      consulta_011: ya estaba needs_review
+  [omitida]      consulta_012: ya estaba needs_review
+
+Resumen: {'resolved': 0, 'needs_review': 0, 'error': 0, 'omitidas': 12}
+Solicitudes enviadas a n8n en esta ejecución: 0
+Tablero: data/tablero.html

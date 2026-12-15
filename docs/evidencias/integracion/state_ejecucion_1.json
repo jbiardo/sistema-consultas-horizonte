@@ -1,0 +1,151 @@
+{
+  "consulta_001": {
+    "id": "consulta_001",
+    "category": "cursos",
+    "status": "resolved",
+    "answer": "No, no requiere conocimientos previos de programación.",
+    "reason": null,
+    "sources": [
+      "cursos"
+    ],
+    "question": "¿Necesito saber programar para inscribirme en Programación Inicial?",
+    "processed_at": "2026-12-06T19:49:05"
+  },
+  "consulta_002": {
+    "id": "consulta_002",
+    "category": "horarios",
+    "status": "resolved",
+    "answer": "Martes y jueves de 19:00 a 21:00 (hora de Uruguay), desde el 9 de marzo de 2027.",
+    "reason": null,
+    "sources": [
+      "calendario"
+    ],
+    "question": "¿Qué días y a qué hora se dicta Programación Inicial en marzo de 2027?",
+    "processed_at": "2026-12-06T19:49:10"
+  },
+  "consulta_003": {
+    "id": "consulta_003",
+    "category": "inscripciones",
+    "status": "resolved",
+    "answer": "Tener al menos 16 años, informar un correo y completar los datos del formulario electrónico.",
+    "reason": null,
+    "sources": [
+      "inscripciones"
+    ],
+    "question": "¿Qué datos necesito para completar la inscripción?",
+    "processed_at": "2026-12-06T19:49:14"
+  },
+  "consulta_004": {
+    "id": "consulta_004",
+    "category": "cursos",
+    "status": "resolved",
+    "answer": "No, Programación Inicial es gratuito.",
+    "reason": null,
+    "sources": [
+      "cursos"
+    ],
+    "question": "¿Programación Inicial tiene costo?",
+    "processed_at": "2026-12-06T19:49:18"
+  },
+  "consulta_005": {
+    "id": "consulta_005",
+    "category": "certificaciones",
+    "status": "resolved",
+    "answer": "Completando al menos el 80% de las actividades obligatorias y entregando el proyecto final; se envía en PDF dentro de dos semanas.",
+    "reason": null,
+    "sources": [
+      "certificaciones"
+    ],
+    "question": "¿Cómo consigo la constancia digital?",
+    "processed_at": "2026-12-06T19:49:22"
+  },
+  "consulta_006": {
+    "id": "consulta_006",
+    "category": "institucion",
+    "status": "resolved",
+    "answer": "Por correo electrónico a consultas@centrohorizonte.example.",
+    "reason": null,
+    "sources": [
+      "institucion"
+    ],
+    "question": "¿Cómo puedo contactar al área administrativa?",
+    "processed_at": "2026-12-06T19:49:26"
+  },
+  "consulta_007": {
+    "id": "consulta_007",
+    "category": "cursos",
+    "status": "resolved",
+    "answer": "No se pide experiencia. Se dicta martes y jueves de 19:00 a 21:00 (hora de Uruguay).",
+    "reason": null,
+    "sources": [
+      "cursos",
+      "inscripciones",
+      "calendario"
+    ],
+    "question": "¿Piden experiencia para Programación Inicial y cuál es su horario?",
+    "processed_at": "2026-12-06T19:49:30"
+  },
+  "consulta_008": {
+    "id": "consulta_008",
+    "category": "cursos",
+    "status": "resolved",
+    "answer": "Sí, es gratuito. Al completar el 80% de las actividades y entregar el proyecto final se recibe una constancia digital de participación.",
+    "reason": null,
+    "sources": [
+      "cursos",
+      "certificaciones"
+    ],
+    "question": "¿Programación Inicial es gratuito y entregan algún certificado?",
+    "processed_at": "2026-12-06T19:49:34"
+  },
+  "consulta_009": {
+    "id": "consulta_009",
+    "category": "inscripciones",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "La edad permite inscribirse, pero no hay información sobre cursos presenciales en enero de 2027.",
+    "sources": [
+      "inscripciones",
+      "calendario"
+    ],
+    "question": "Tengo 17 años. ¿Puedo inscribirme y planean ofrecer cursos presenciales en enero de 2027?",
+    "processed_at": "2026-12-06T19:49:38"
+  },
+  "consulta_010": {
+    "id": "consulta_010",
+    "category": "inscripciones",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "Se puede responder cómo inscribirse, pero no hay información publicada sobre pagos en cuotas.",
+    "sources": [
+      "inscripciones"
+    ],
+    "question": "¿Cómo me inscribo y puedo pagar en cuotas?",
+    "processed_at": "2026-12-06T19:49:42"
+  },
+  "consulta_011": {
+    "id": "consulta_011",
+    "category": "calendario",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "No hay fechas anunciadas para enero de 2027; no se puede confirmar que no habrá.",
+    "sources": [
+      "calendario",
+      "cursos"
+    ],
+    "question": "¿Habrá cursos presenciales durante enero de 2027?",
+    "processed_at": "2026-12-06T19:49:46"
+  },
+  "consulta_012": {
+    "id": "consulta_012",
+    "category": "cursos",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "No indica a qué curso se refiere y cada curso dura distinto.",
+    "sources": [
+      "cursos"
+    ],
+    "question": "¿Cuánto dura el curso?",
+    "processed_at": "2026-12-06T19:49:50"
+  }
+}

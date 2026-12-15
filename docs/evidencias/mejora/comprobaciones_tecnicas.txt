@@ -1,0 +1,68 @@
+### 1. Primera ejecución: dos normales, vacía con BOM, UTF-16 de PowerShell, Latin-1 y respuesta fuera de contrato
+$ python processor.py pt/ok.json
+Consultas en pt/inbox: 6   Estado: pt/state.json
+
+  [resolved    ] consulta_001: No, no requiere conocimientos previos de programación.
+  [resolved    ] consulta_004: No, Programación Inicial es gratuito.
+  [error       ] contrato_roto: Respuesta fuera de contrato: status inválido: 'maybe'
+  [error       ] latin1: El archivo no está en UTF-8: no se envió a n8n.
+  [resolved    ] powershell_utf16: Por correo electrónico a consultas@centrohorizonte.example.
+  [error       ] vacia_con_bom: La consulta está vacía: no se envió a n8n.
+
+Resumen: {'resolved': 3, 'needs_review': 0, 'error': 3, 'omitidas': 0}
+Solicitudes enviadas a n8n en esta ejecución: 4
+Respuestas con datos que no aparecen en sus fuentes: 0
+Tablero: pt/tablero.html
+código de salida: 0
+
+### 2. Persistencia: misma ejecución otra vez (solo se reintentan las que quedaron en error)
+$ python processor.py pt/ok.json
+  [omitida]      consulta_001: ya estaba resolved
+  [omitida]      consulta_004: ya estaba resolved
+  [error       ] contrato_roto: Respuesta fuera de contrato: status inválido: 'maybe'
+  [error       ] latin1: El archivo no está en UTF-8: no se envió a n8n.
+  [omitida]      powershell_utf16: ya estaba resolved
+  [error       ] vacia_con_bom: La consulta está vacía: no se envió a n8n.
+Resumen: {'resolved': 0, 'needs_review': 0, 'error': 3, 'omitidas': 3}
+Solicitudes enviadas a n8n en esta ejecución: 1
+
+### 3. Fallo de conexión con n8n (URL a un puerto sin servicio) + consulta nueva
+$ python processor.py pt/sin_conexion.json
+  [error       ] consulta_nueva: Fallo técnico al llamar a n8n: No se pudo leer la respuesta del Webhook: <urlopen error [Errno 111] Connection refused>
+Solicitudes enviadas a n8n en esta ejecución: 2
+
+### 4. Recuperación con la URL correcta
+$ python processor.py pt/ok.json
+  [resolved    ] consulta_nueva: Completando al menos el 80% de las actividades obligatorias y entregando el proyecto final; se envía en PDF dentro de dos semanas.
+Solicitudes enviadas a n8n en esta ejecución: 2
+
+### 5. Estado corrupto (sobre una COPIA de pt/state.json)
+$ python processor.py pt/corrupto.json
+ERROR: pt/copia_corrupta.json no contiene JSON válido: Expecting ',' delimiter: line 73 column 1 (char 2149)
+No se procesó nada y el archivo no se modificó. Revísenlo o restauren una copia.
+código de salida: 1
+hash antes d1c68a8957658845 / después d1c68a8957658845 (iguales = el archivo no se tocó)
+el estado original sigue válido: 7 registros
+
+### 6. Salida guardada en un archivo en Windows (codificación cp1252) con un AVISO de fundamentación
+$ python processor.py pt/aviso.json > salida.txt   (simulado con PYTHONIOENCODING=cp1252)
+código de salida: 0
+  [resolved    ] prueba_fuente: Se dicta martes y jueves de 19:00 a 21:00.
+                 AVISO: no aparecen en las fuentes citadas: 19:00, 21:00
+Tablero: pt/tablero_state_aviso.html
+
+### 7. Inbox vacío
+$ python processor.py pt/vacio.json
+El inbox está vacío: no se envió ninguna consulta.
+Solicitudes enviadas a n8n en esta ejecución: 0
+
+### 8. Configuración a la que le faltan claves
+$ python processor.py pt/sin_claves.json
+A pt/sin_claves.json le faltan estas claves: inbox_dir, state_file (ver config.example.json)
+código de salida: 1
+
+### 9. Base de conocimiento inexistente (se detiene ANTES de enviar nada)
+$ python processor.py pt/sin_base.json
+No existe la base de conocimiento knowledge/no_existe.md (revisar knowledge_file en la configuración).
+código de salida: 1
+no se creó estado: no se envió nada

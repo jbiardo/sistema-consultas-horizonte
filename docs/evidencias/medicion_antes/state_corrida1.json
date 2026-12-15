@@ -1,0 +1,142 @@
+{
+  "consulta_001": {
+    "id": "consulta_001",
+    "category": "cursos",
+    "status": "resolved",
+    "answer": "No, el curso de Programación Inicial no requiere conocimientos previos de programación.",
+    "reason": null,
+    "sources": [
+      "cursos"
+    ],
+    "question": "¿Necesito saber programar para inscribirme en Programación Inicial?",
+    "processed_at": "2026-12-13T16:38:39"
+  },
+  "consulta_002": {
+    "id": "consulta_002",
+    "category": "calendario",
+    "status": "resolved",
+    "answer": "El próximo grupo de Programación Inicial comienza el 9 de marzo de 2027 y se reúne los martes y jueves de 19:00 a 21:00, hora de Uruguay.",
+    "reason": null,
+    "sources": [
+      "calendario"
+    ],
+    "question": "¿Qué días y a qué hora se dicta Programación Inicial en marzo de 2027?",
+    "processed_at": "2026-12-13T16:38:45"
+  },
+  "consulta_003": {
+    "id": "consulta_003",
+    "category": "inscripciones",
+    "status": "resolved",
+    "answer": "Para inscribirse se requiere tener al menos 16 años, informar una dirección de correo y completar los datos solicitados en el formulario electrónico.",
+    "reason": null,
+    "sources": [
+      "inscripciones"
+    ],
+    "question": "¿Qué datos necesito para completar la inscripción?",
+    "processed_at": "2026-12-13T16:38:54"
+  },
+  "consulta_004": {
+    "id": "consulta_004",
+    "category": "cursos",
+    "status": "resolved",
+    "answer": "Sí, el curso Programación Inicial es gratuito.",
+    "reason": null,
+    "sources": [
+      "cursos"
+    ],
+    "question": "¿Programación Inicial tiene costo?",
+    "processed_at": "2026-12-13T16:39:01"
+  },
+  "consulta_005": {
+    "id": "consulta_005",
+    "status": "error",
+    "reason": "Fallo técnico al llamar a n8n: El Webhook devolvió HTTP 500",
+    "attempts": 1,
+    "question": "¿Cómo consigo la constancia digital?",
+    "processed_at": "2026-12-13T16:39:07"
+  },
+  "consulta_006": {
+    "id": "consulta_006",
+    "category": "institucion",
+    "status": "resolved",
+    "answer": "La atención administrativa del Centro Horizonte se realiza exclusivamente por correo electrónico a consultas@centrohorizonte.example.",
+    "reason": null,
+    "sources": [
+      "institucion"
+    ],
+    "question": "¿Cómo puedo contactar al área administrativa?",
+    "processed_at": "2026-12-13T16:39:19"
+  },
+  "consulta_007": {
+    "id": "consulta_007",
+    "category": "cursos",
+    "status": "resolved",
+    "answer": "Para Programación Inicial no se solicita experiencia previa. El curso se reúne los martes y jueves de 19:00 a 21:00, hora de Uruguay.",
+    "reason": null,
+    "sources": [
+      "inscripciones",
+      "calendario"
+    ],
+    "question": "¿Piden experiencia para Programación Inicial y cuál es su horario?",
+    "processed_at": "2026-12-13T16:39:25"
+  },
+  "consulta_008": {
+    "id": "consulta_008",
+    "status": "error",
+    "reason": "Fallo técnico al llamar a n8n: El Webhook devolvió HTTP 500",
+    "attempts": 1,
+    "question": "¿Programación Inicial es gratuito y entregan algún certificado?",
+    "processed_at": "2026-12-13T16:39:31"
+  },
+  "consulta_009": {
+    "id": "consulta_009",
+    "category": "cursos",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "La consulta incluye una pregunta sobre si se planean ofrecer cursos presenciales en enero de 2027, y la base establece que la ausencia de información no permite afirmar qué se planea ofrecer ni sobre fechas no anunciadas.",
+    "sources": [
+      "cursos",
+      "calendario",
+      "inscripciones"
+    ],
+    "question": "Tengo 17 años. ¿Puedo inscribirme y planean ofrecer cursos presenciales en enero de 2027?",
+    "processed_at": "2026-12-13T16:39:38"
+  },
+  "consulta_010": {
+    "id": "consulta_010",
+    "category": "inscripciones",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "La base de conocimiento indica que no hay información publicada sobre pagos en cuotas, por lo que este aspecto requiere revisión o atención humana.",
+    "sources": [
+      "inscripciones"
+    ],
+    "question": "¿Cómo me inscribo y puedo pagar en cuotas?",
+    "processed_at": "2026-12-13T16:39:44"
+  },
+  "consulta_011": {
+    "id": "consulta_011",
+    "category": "cursos",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "La base de conocimiento no tiene información sobre la disponibilidad de cursos presenciales en enero de 2027.",
+    "sources": [
+      "cursos",
+      "calendario"
+    ],
+    "question": "¿Habrá cursos presenciales durante enero de 2027?",
+    "processed_at": "2026-12-13T16:39:50"
+  },
+  "consulta_012": {
+    "id": "consulta_012",
+    "category": "cursos",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "La consulta es ambigua porque no especifica a cuál de los cursos (Programación Inicial, Herramientas Digitales o Seguridad Digital Cotidiana) se refiere.",
+    "sources": [
+      "cursos"
+    ],
+    "question": "¿Cuánto dura el curso?",
+    "processed_at": "2026-12-13T16:39:56"
+  }
+}

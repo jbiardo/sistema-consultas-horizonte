@@ -1,0 +1,6 @@
+== antes: ejecuciones_n8n: 106
+== después de la ejecución 1: ejecuciones_n8n: 118
+== después de la ejecución 2: ejecuciones_n8n: 118
+== después de la ejecución 3: ejecuciones_n8n: 119
+== después de la ejecución 4 (Gemini caído): ejecuciones_n8n: 120
+== después de la ejecución 5: ejecuciones_n8n: 121

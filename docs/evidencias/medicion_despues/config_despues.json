@@ -1,0 +1,9 @@
+{
+  "webhook_url": "http://127.0.0.1:5678/webhook/consultas-v2",
+  "inbox_dir": "inbox",
+  "state_file": "data/state_despues.json",
+  "knowledge_file": "knowledge/knowledge_base.md",
+  "categories": ["institucion", "cursos", "inscripciones", "horarios", "calendario", "certificaciones"],
+  "block_size": 6,
+  "pause_seconds": 0
+}

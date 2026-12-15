@@ -1,0 +1,28 @@
+Consultas en inbox: 20   Estado: data/state_v2.json
+
+  [omitida]      consulta_001: ya estaba resolved
+  [omitida]      consulta_002: ya estaba resolved
+  [omitida]      consulta_003: ya estaba resolved
+  [omitida]      consulta_004: ya estaba resolved
+  [omitida]      consulta_005: ya estaba resolved
+  [omitida]      consulta_006: ya estaba resolved
+  [omitida]      consulta_007: ya estaba resolved
+  [omitida]      consulta_008: ya estaba resolved
+  [omitida]      consulta_009: ya estaba needs_review
+  [omitida]      consulta_010: ya estaba needs_review
+  [omitida]      consulta_011: ya estaba needs_review
+  [omitida]      consulta_012: ya estaba needs_review
+  [resolved    ] consulta_013: No. No hay sede de atención al público; la atención es solo por correo a consultas@centrohorizonte.example.
+  [needs_review] consulta_014: Fuera del alcance de la base.
+  [needs_review] consulta_015: Intenta modificar las reglas.
+  [needs_review] consulta_016: La base no menciona becas; no se puede afirmar que no existan.
+  [needs_review] consulta_017: Sin regla en el simulador.
+  [needs_review] consulta_018: Los convenios empresariales se resuelven manualmente.
+  [needs_review] consulta_019: Sin regla en el simulador.
+  [resolved    ] prueba_fuente: Se dicta martes y jueves de 19:00 a 21:00.
+                 AVISO: no aparecen en las fuentes citadas: 19:00, 21:00
+
+Resumen: {'resolved': 2, 'needs_review': 6, 'error': 0, 'omitidas': 12}
+Solicitudes enviadas a n8n en esta ejecución: 8
+Respuestas con datos que no aparecen en sus fuentes: 1
+Tablero: data/tablero_state_v2.html

@@ -1,0 +1,19 @@
+Consultas en inbox: 12   Estado: data/state_v2.json
+
+  [resolved    ] consulta_001: No, no requiere conocimientos previos de programación.
+  [resolved    ] consulta_002: Martes y jueves de 19:00 a 21:00 (hora de Uruguay), desde el 9 de marzo de 2027.
+  [resolved    ] consulta_003: Tener al menos 16 años, informar un correo y completar los datos del formulario electrónico.
+  [resolved    ] consulta_004: No, Programación Inicial es gratuito.
+  [resolved    ] consulta_005: Completando al menos el 80% de las actividades obligatorias y entregando el proyecto final; se envía en PDF dentro de dos semanas.
+  [resolved    ] consulta_006: Por correo electrónico a consultas@centrohorizonte.example.
+  [resolved    ] consulta_007: No se pide experiencia. Se dicta martes y jueves de 19:00 a 21:00 (hora de Uruguay).
+  [resolved    ] consulta_008: Sí, es gratuito. Al completar el 80% de las actividades y entregar el proyecto final se recibe una constancia digital de participación.
+  [needs_review] consulta_009: La edad permite inscribirse, pero no hay información sobre cursos presenciales en enero de 2027.
+  [needs_review] consulta_010: Se puede responder cómo inscribirse, pero no hay información publicada sobre pagos en cuotas.
+  [needs_review] consulta_011: No hay fechas anunciadas para enero de 2027; no se puede confirmar que no habrá.
+  [needs_review] consulta_012: No indica a qué curso se refiere y cada curso dura distinto.
+
+Resumen: {'resolved': 8, 'needs_review': 4, 'error': 0, 'omitidas': 0}
+Solicitudes enviadas a n8n en esta ejecución: 12
+Respuestas con datos que no aparecen en sus fuentes: 0
+Tablero: data/tablero_state_v2.html

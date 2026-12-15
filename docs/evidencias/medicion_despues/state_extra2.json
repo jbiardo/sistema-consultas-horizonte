@@ -1,0 +1,75 @@
+{
+  "consulta_030": {
+    "id": "consulta_030",
+    "category": "inscripciones",
+    "status": "resolved",
+    "answer": "Las inscripciones para Programación Inicial se reciben entre el 1 y el 20 de febrero de 2027.",
+    "reason": null,
+    "sources": [
+      "calendario",
+      "inscripciones"
+    ],
+    "question": "¿Cuándo son las inscripciones para Programación Inicial?",
+    "processed_at": "2026-12-14T11:50:44"
+  },
+  "consulta_031": {
+    "id": "consulta_031",
+    "category": "cursos",
+    "status": "resolved",
+    "answer": "Para cursar Programación Inicial necesitas tener al menos 16 años, una computadora y conexión a internet. No requiere conocimientos previos ni experiencia laboral previa.",
+    "reason": null,
+    "sources": [
+      "institucion",
+      "cursos",
+      "inscripciones"
+    ],
+    "question": "¿Qué necesito tener para cursar Programación Inicial?",
+    "processed_at": "2026-12-14T11:50:44"
+  },
+  "consulta_032": {
+    "id": "consulta_032",
+    "category": "certificaciones",
+    "status": "resolved",
+    "answer": "No, la constancia digital de participación no equivale a un título universitario.",
+    "reason": null,
+    "sources": [
+      "certificaciones"
+    ],
+    "question": "¿La constancia equivale a un título universitario?",
+    "processed_at": "2026-12-14T11:50:44"
+  },
+  "consulta_033": {
+    "id": "consulta_033",
+    "category": "cursos",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "La base de conocimiento no contiene información sobre el costo del curso Herramientas Digitales.",
+    "sources": [
+      "cursos"
+    ],
+    "question": "¿Herramientas Digitales tiene costo?",
+    "processed_at": "2026-12-14T11:50:44"
+  },
+  "consulta_034": {
+    "id": "consulta_034",
+    "category": "certificaciones",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "La base indica que los casos administrativos excepcionales relacionados con constancias se resuelven mediante atención humana.",
+    "sources": [
+      "certificaciones"
+    ],
+    "question": "Perdí mi constancia, ¿me la pueden reenviar?",
+    "processed_at": "2026-12-14T11:50:44"
+  },
+  "consulta_035": {
+    "id": "consulta_035",
+    "category": "fuera_de_alcance",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "La consulta no tiene relación con la institución ni con los temas de la base de conocimiento.",
+    "sources": [],
+    "question": "¿Cuál es la capital de Francia?",
+    "processed_at": "2026-12-14T11:50:44"
+  }
+}

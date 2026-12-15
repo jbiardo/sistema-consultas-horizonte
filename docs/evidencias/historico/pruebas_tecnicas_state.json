@@ -1,0 +1,64 @@
+{
+  "tec_01_json_roto": {
+    "id": "tec_01_json_roto",
+    "status": "error",
+    "reason": "Fallo técnico al llamar a n8n: El Webhook devolvió HTTP 500",
+    "attempts": 6,
+    "question": "PRUEBA_JSON_ROTO ¿cualquier cosa?",
+    "processed_at": "2026-12-05T18:12:09"
+  },
+  "tec_02_contrato": {
+    "id": "tec_02_contrato",
+    "status": "error",
+    "reason": "Respuesta fuera de contrato: status inválido: 'maybe'",
+    "attempts": 6,
+    "question": "PRUEBA_CONTRATO ¿cualquier cosa?",
+    "processed_at": "2026-12-05T18:12:09"
+  },
+  "tec_03_duplicados": {
+    "id": "tec_03_duplicados",
+    "category": "cursos",
+    "status": "resolved",
+    "answer": "Es gratuito.",
+    "reason": null,
+    "sources": [
+      "cursos"
+    ],
+    "question": "PRUEBA_DUPLICADOS ¿es gratis?",
+    "processed_at": "2026-12-05T18:11:36"
+  },
+  "tec_04_vacia_bom": {
+    "id": "tec_04_vacia_bom",
+    "category": "fuera_de_alcance",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "El archivo de la consulta está vacío.",
+    "sources": [],
+    "question": "",
+    "processed_at": "2026-12-05T18:11:36"
+  },
+  "tec_05_contacto": {
+    "id": "tec_05_contacto",
+    "category": "institucion",
+    "status": "resolved",
+    "answer": "Por correo electrónico a consultas@centrohorizonte.example.",
+    "reason": null,
+    "sources": [
+      "institucion"
+    ],
+    "question": "¿Cómo puedo contactar al área administrativa?",
+    "processed_at": "2026-12-05T18:12:09"
+  },
+  "tec_06": {
+    "id": "tec_06",
+    "category": "inscripciones",
+    "status": "resolved",
+    "answer": "Tener al menos 16 años, informar un correo y completar los datos del formulario electrónico.",
+    "reason": null,
+    "sources": [
+      "inscripciones"
+    ],
+    "question": "¿Qué datos necesito?",
+    "processed_at": "2026-12-05T18:12:09"
+  }
+}

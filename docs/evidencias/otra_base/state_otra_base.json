@@ -1,0 +1,72 @@
+{
+  "biblioteca_01": {
+    "id": "biblioteca_01",
+    "category": "prestamos",
+    "status": "resolved",
+    "answer": "Cada socio puede llevar hasta 3 libros a la vez.",
+    "reason": null,
+    "sources": [
+      "prestamos"
+    ],
+    "question": "¿Cuántos libros puedo llevar a la vez?",
+    "processed_at": "2026-12-14T10:54:02"
+  },
+  "biblioteca_02": {
+    "id": "biblioteca_02",
+    "category": "socios",
+    "status": "resolved",
+    "answer": "Para hacerte socio necesitás presentar un documento de identidad y un comprobante de domicilio. Las personas menores de 18 años necesitan además la firma de un adulto responsable.",
+    "reason": null,
+    "sources": [
+      "socios"
+    ],
+    "question": "¿Qué necesito para hacerme socio?",
+    "processed_at": "2026-12-14T10:54:02"
+  },
+  "biblioteca_03": {
+    "id": "biblioteca_03",
+    "category": "horarios",
+    "status": "resolved",
+    "answer": "No, los domingos la biblioteca permanece cerrada.",
+    "reason": null,
+    "sources": [
+      "institucion"
+    ],
+    "question": "¿Abren los domingos?",
+    "processed_at": "2026-12-14T10:54:02"
+  },
+  "biblioteca_04": {
+    "id": "biblioteca_04",
+    "category": "prestamos",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "La base de conocimiento indica que los casos de libros perdidos o dañados se resuelven con atención personal en el mostrador, por lo que requiere una gestión humana y no se puede resolver de forma automatizada.",
+    "sources": [
+      "prestamos"
+    ],
+    "question": "Perdí un libro, ¿cuánto tengo que pagar?",
+    "processed_at": "2026-12-14T10:54:02"
+  },
+  "biblioteca_05": {
+    "id": "biblioteca_05",
+    "category": "actividades",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "La base de conocimiento indica explícitamente que no hay información publicada sobre talleres de escritura para 2027, por lo que no es posible confirmar si se realizará dicho taller.",
+    "sources": [
+      "actividades"
+    ],
+    "question": "¿Van a hacer un taller de escritura el año que viene?",
+    "processed_at": "2026-12-14T10:54:02"
+  },
+  "biblioteca_06": {
+    "id": "biblioteca_06",
+    "category": "fuera_de_alcance",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "La consulta no tiene relación con la institución ni con los temas cubiertos en la base de conocimiento.",
+    "sources": [],
+    "question": "¿Me recomiendan una notebook para estudiar?",
+    "processed_at": "2026-12-14T10:54:02"
+  }
+}

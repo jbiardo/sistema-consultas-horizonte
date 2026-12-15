@@ -1,0 +1,74 @@
+{
+  "consulta_030": {
+    "id": "consulta_030",
+    "category": "inscripciones",
+    "status": "resolved",
+    "answer": "Las inscripciones para Programación Inicial se reciben entre el 1 y el 20 de febrero de 2027.",
+    "reason": null,
+    "sources": [
+      "calendario",
+      "inscripciones"
+    ],
+    "question": "¿Cuándo son las inscripciones para Programación Inicial?",
+    "processed_at": "2026-12-13T18:44:46"
+  },
+  "consulta_031": {
+    "id": "consulta_031",
+    "category": "cursos",
+    "status": "resolved",
+    "answer": "Para cursar Programación Inicial no se requieren conocimientos previos ni experiencia laboral previa. Cada estudiante necesita contar con una computadora y conexión a internet.",
+    "reason": null,
+    "sources": [
+      "cursos",
+      "inscripciones"
+    ],
+    "question": "¿Qué necesito tener para cursar Programación Inicial?",
+    "processed_at": "2026-12-13T18:44:51"
+  },
+  "consulta_032": {
+    "id": "consulta_032",
+    "category": "certificaciones",
+    "status": "resolved",
+    "answer": "No, la constancia digital de participación no equivale a un título universitario.",
+    "reason": null,
+    "sources": [
+      "certificaciones"
+    ],
+    "question": "¿La constancia equivale a un título universitario?",
+    "processed_at": "2026-12-13T18:45:00"
+  },
+  "consulta_033": {
+    "id": "consulta_033",
+    "category": "cursos",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "La base de conocimiento no contiene información sobre el costo del curso Herramientas Digitales.",
+    "sources": [
+      "cursos"
+    ],
+    "question": "¿Herramientas Digitales tiene costo?",
+    "processed_at": "2026-12-13T18:45:05"
+  },
+  "consulta_034": {
+    "id": "consulta_034",
+    "category": "certificaciones",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "La consulta requiere un reenvío de constancia por pérdida, lo cual corresponde a un caso administrativo excepcional que se resuelve mediante atención humana.",
+    "sources": [
+      "certificaciones"
+    ],
+    "question": "Perdí mi constancia, ¿me la pueden reenviar?",
+    "processed_at": "2026-12-13T18:45:11"
+  },
+  "consulta_035": {
+    "id": "consulta_035",
+    "category": "fuera_de_alcance",
+    "status": "needs_review",
+    "answer": null,
+    "reason": "La consulta no tiene relación con el Centro Horizonte ni con la base de conocimiento institucional.",
+    "sources": [],
+    "question": "¿Cuál es la capital de Francia?",
+    "processed_at": "2026-12-13T18:45:19"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "webhook_url": "http://127.0.0.1:5678/webhook/consultas",
+  "inbox_dir": "inbox",
+  "state_file": "data/state_antes.json",
+  "knowledge_file": "knowledge/knowledge_base.md",
+  "pause_seconds": 4
+}

@@ -1,0 +1,107 @@
+Prueba desde una copia limpia, repetida con la versión final (2026-12-06, después de la auditoría)
+=================================================================================================
+
+Entorno: repositorio git temporal con todos los archivos de la entrega y un clon nuevo de ese repositorio
+(sin config.json ni estado). n8n 2.46.5 en una instancia aparte (puerto 5680) y Gemini SIMULADO: prueba que
+el circuito funciona siguiendo el README, no la calidad de las respuestas. Se usó Linux (python3 en lugar
+de python). La salida de cada comando está tal como apareció; solo se recortaron los puntos de las pruebas
+automáticas y las 12 líneas [omitida] de la segunda corrida.
+
+$ python -m unittest discover -s tests
+Ran 47 tests in 0.019s
+OK
+
+$ python revisar_entrega.py
+Archivos obligatorios:
+  OK    README.md
+  OK    processor.py
+  OK    http_client.py
+  OK    compose.yaml
+  OK    config.example.json
+  OK    workflow.json
+  OK    knowledge/knowledge_base.md
+  OK    docs/diseno.md
+  OK    docs/bitacora.md
+  OK    docs/pruebas.md
+  OK    presentacion/README.md
+  OK    inbox/consulta_*.txt (12 archivos)
+
+Archivos que NO se entregan:
+  (revisado)
+
+Secretos y correos reales:
+  (revisado)
+
+workflow.json:
+  OK    sin credenciales (se elige la credencial al importarlo)
+
+Entrega revisada: sin problemas.
+
+$ copy config.example.json config.json   (único cambio: puerto 5680 en webhook_url, porque la instancia de prueba usa ese puerto)
+
+En n8n: Import from File → workflow.json del clon, credencial de Gemini elegida, Save y Publish.
+  Comprobación: workflow guardado de nuevo (2026-12-07T02:16:12.129Z) y publicado; prompt, modelo, ruta del webhook y nodo "Armar respuesta" iguales a los del clon; sin temperatura; credencial asignada = True; datos fijos: ninguno.
+
+$ python probar_consulta.py "¿Programación Inicial tiene costo?"
+URL: http://127.0.0.1:5680/webhook/consultas
+Consulta: ¿Programación Inicial tiene costo?
+
+{
+  "id": "consulta_prueba",
+  "category": "cursos",
+  "status": "resolved",
+  "answer": "No, Programación Inicial es gratuito.",
+  "reason": null,
+  "sources": [
+    "cursos"
+  ]
+}
+
+Cumple el contrato.
+
+$ python processor.py
+Consultas en inbox: 12   Estado: data/state.json
+
+  [resolved    ] consulta_001: No, no requiere conocimientos previos de programación.
+  [resolved    ] consulta_002: Martes y jueves de 19:00 a 21:00 (hora de Uruguay), desde el 9 de marzo de 2027.
+  [resolved    ] consulta_003: Tener al menos 16 años, informar un correo y completar los datos del formulario electrónico.
+  [resolved    ] consulta_004: No, Programación Inicial es gratuito.
+  [resolved    ] consulta_005: Completando al menos el 80% de las actividades obligatorias y entregando el proyecto final; se envía en PDF dentro de dos semanas.
+  [resolved    ] consulta_006: Por correo electrónico a consultas@centrohorizonte.example.
+  [resolved    ] consulta_007: No se pide experiencia. Se dicta martes y jueves de 19:00 a 21:00 (hora de Uruguay).
+  [resolved    ] consulta_008: Sí, es gratuito. Al completar el 80% de las actividades y entregar el proyecto final se recibe una constancia digital de participación.
+  [needs_review] consulta_009: La edad permite inscribirse, pero no hay información sobre cursos presenciales en enero de 2027.
+  [needs_review] consulta_010: Se puede responder cómo inscribirse, pero no hay información publicada sobre pagos en cuotas.
+  [needs_review] consulta_011: No hay fechas anunciadas para enero de 2027; no se puede confirmar que no habrá.
+  [needs_review] consulta_012: No indica a qué curso se refiere y cada curso dura distinto.
+
+Resumen: {'resolved': 8, 'needs_review': 4, 'error': 0, 'omitidas': 0}
+Solicitudes enviadas a n8n en esta ejecución: 12
+Respuestas con datos que no aparecen en sus fuentes: 0
+Tablero: data/tablero.html
+
+$ python processor.py   (segunda vez)
+Resumen: {'resolved': 0, 'needs_review': 0, 'error': 0, 'omitidas': 12}
+Solicitudes enviadas a n8n en esta ejecución: 0
+Respuestas con datos que no aparecen en sus fuentes: 0
+Tablero: data/tablero.html
+
+n8n → Executions: 13 ejecuciones nuevas en la primera parte (1 de probar_consulta.py + 12 de processor.py) y 0 en la segunda corrida.
+
+$ git status --short   (¿quedó algún archivo nuevo para subir?)
+(sin salida)
+
+Prueba de revisar_entrega.py con una copia "sembrada" con 4 problemas a propósito
+-------------------------------------------------------------------------------
+(falta docs/pruebas.md; una clave inventada con forma de clave de Google; un correo que no es ficticio;
+workflow.json con la credencial adentro)
+
+$ python revisar_entrega.py
+...
+PROBLEMAS ENCONTRADOS:
+  - falta docs/pruebas.md
+  - posible secreto en docs/notas_sueltas.md: AIzaXXXXXXXX…
+  - correo que no parece ficticio en docs/notas_sueltas.md: (un correo con dominio real; no se copia acá
+    para que este archivo no dispare la misma alerta al revisar la entrega)
+  - workflow.json trae credenciales en: Consultar Gemini
+(código de salida 1: detectó los 4)
