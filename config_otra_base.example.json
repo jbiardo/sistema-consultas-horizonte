@@ -1,0 +1,15 @@
+{
+  "webhook_url": "http://127.0.0.1:5678/webhook/consultas-bloques",
+  "inbox_dir": "pruebas_otra_base",
+  "state_file": "data/state_otra_base.json",
+  "knowledge_file": "knowledge/biblioteca_las_acacias.md",
+  "categories": [
+    "institucion",
+    "horarios",
+    "socios",
+    "prestamos",
+    "actividades"
+  ],
+  "block_size": 6,
+  "pause_seconds": 0
+}
